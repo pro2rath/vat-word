@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAT-word - Professional Word Editor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* A subtle class to fade elements in on scroll */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .scroll-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- Header Section -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-gray-900/70 backdrop-blur-lg border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tight">VAT-word</a>
+            <nav class="hidden md:flex items-center space-x-6">
+                <a href="#features" class="text-gray-400 hover:text-white transition-colors duration-300">Features</a>
+                <a href="#technical" class="text-gray-400 hover:text-white transition-colors duration-300">Technology</a>
+                <a href="https://pro2rath.github.io/vat_word/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-300">Open Editor</a>
+            </nav>
+            <a href="https://pro2rath.github.io/vat_word/" target="_blank" rel="noopener noreferrer" class="hidden md:inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-2 px-4 rounded-lg transition-transform duration-300 hover:scale-105">Get Started</a>
+        </div>
+    </header>
+
+    <main class="overflow-x-hidden">
+        <!-- Hero Section -->
+        <section id="hero" class="pt-32 pb-16 text-center">
+            <div class="container mx-auto px-6">
+                <div class="scroll-reveal">
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Desktop Power, <br class="hidden md:block"> Web Freedom.</h1>
+                    <p class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-8">
+                        VAT-word delivers a complete, enterprise-grade document processing suite directly in your browser. Experience the future of document creation and collaboration.
+                    </p>
+                    <a href="https://pro2rath.github.io/vat_word/" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform duration-300 inline-block hover:scale-105 shadow-lg shadow-indigo-600/30">
+                        Open Editor
+                    </a>
+                </div>
+                 <!-- Placeholder for app screenshot -->
+                <div class="mt-16 scroll-reveal">
+                     <div class="relative max-w-5xl mx-auto p-2 bg-gray-800/50 rounded-xl shadow-2xl shadow-black/30 ring-1 ring-white/10">
+                        <img src="https://placehold.co/1200x675/1a1a1a/e0e0e0?text=VAT-word+Ribbon+UI" alt="VAT-word App Screenshot" class="rounded-lg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6 text-center">
+                <div class="scroll-reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">An Uncompromisingly Powerful Editor</h2>
+                    <p class="text-gray-400 max-w-3xl mx-auto mb-12">From rich text editing and professional formatting to real-time collaboration and advanced document management, VAT-word has you covered.</p>
+                </div>
+                <!-- Feature Categories -->
+                <div class="space-y-16">
+                    <!-- Category: Core Editing & UI -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8 text-indigo-400 scroll-reveal">Core Editing & Interface</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                            <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">Rich Text Editor Engine</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Real-time WYSIWYG editing</li>
+                                    <li>Advanced `execCommand()` API</li>
+                                    <li>Custom toolbar integration</li>
+                                </ul>
+                            </div>
+                             <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">Ribbon Interface System</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Microsoft Office-style ribbon</li>
+                                    <li>8 primary tabs (Home, Insert, etc.)</li>
+                                    <li>Contextual & responsive toolbars</li>
+                                </ul>
+                            </div>
+                            <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">Advanced Formatting</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Full font & paragraph management</li>
+                                    <li>Advanced list and text effects</li>
+                                    <li>Highlighting & case conversion</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Category: Collaboration & Workflow -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8 text-indigo-400 scroll-reveal">Collaboration & Workflow</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                            <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">Collaboration Tools</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Real-time commenting system</li>
+                                    <li>Track changes & version history</li>
+                                    <li>@mentions for team workflows</li>
+                                </ul>
+                            </div>
+                             <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">Document Management</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Multiple document templates</li>
+                                    <li>Configurable auto-save</li>
+                                    <li>Export to PDF, DOCX, HTML, etc.</li>
+                                </ul>
+                            </div>
+                             <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">Cloud Storage Simulation</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Auto-sync functionality</li>
+                                    <li>Offline editing capability</li>
+                                    <li>Cross-device compatibility</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Category: Professional Features -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8 text-indigo-400 scroll-reveal">Professional & Academic Tools</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                            <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">Table & Data Management</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Dynamic table insertion</li>
+                                    <li>Cell merging and splitting</li>
+                                    <li>Styling and data sorting</li>
+                                </ul>
+                            </div>
+                             <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">References & Citations</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Auto Table of Contents</li>
+                                    <li>APA, MLA, Chicago support</li>
+                                    <li>Footnotes and endnotes</li>
+                                </ul>
+                            </div>
+                            <div class="bg-gray-800 p-8 rounded-xl border border-gray-700 scroll-reveal">
+                                <h4 class="text-xl font-bold mb-3">Page Layout & Design</h4>
+                                <ul class="space-y-2 text-gray-400 list-disc list-inside">
+                                    <li>Portrait & landscape orientation</li>
+                                    <li>Precise margin & column controls</li>
+                                    <li>Header & footer management</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Technical Innovation Section -->
+        <section id="technical" class="py-20">
+             <div class="container mx-auto px-6 text-center">
+                 <div class="scroll-reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Built on Modern, Powerful Technology</h2>
+                    <p class="text-gray-400 max-w-3xl mx-auto mb-12">VAT-word leverages cutting-edge web technologies to deliver a fast, secure, and accessible experience.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                     <!-- Tech 1 -->
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 scroll-reveal">
+                        <h3 class="text-xl font-bold mb-2">jsPDF Integration</h3>
+                        <p class="text-gray-400">Client-side, high-fidelity PDF generation with embedded fonts and vector graphics.</p>
+                    </div>
+                    <!-- Tech 2 -->
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 scroll-reveal">
+                        <h3 class="text-xl font-bold mb-2">Accessibility First</h3>
+                        <p class="text-gray-400">Full keyboard navigation, screen reader compatibility, and high contrast modes.</p>
+                    </div>
+                     <!-- Tech 3 -->
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 scroll-reveal">
+                        <h3 class="text-xl font-bold mb-2">Performance Tuned</h3>
+                        <p class="text-gray-400">Lazy loading, efficient DOM manipulation, and a modular architecture for speed.</p>
+                    </div>
+                    <!-- Tech 4 -->
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 scroll-reveal">
+                        <h3 class="text-xl font-bold mb-2">Enterprise Security</h3>
+                        <p class="text-gray-400">Password protection, access control, and digital signature capabilities.</p>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+
+        <!-- Call to Action Section -->
+        <section id="editor" class="py-20 bg-gray-800/50 text-center">
+            <div class="container mx-auto px-6 scroll-reveal">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Start Creating?</h2>
+                <p class="text-gray-400 mb-8 text-lg">Launch the full-featured editor directly in your browser. No installation required.</p>
+                <a href="https://pro2rath.github.io/vat_word/" target="_blank" rel="noopener noreferrer" class="bg-white text-gray-900 hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-transform duration-300 inline-block hover:scale-105 shadow-lg shadow-white/20">
+                    Open Editor
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="border-t border-gray-800">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <p>&copy; 2025 VAT-word. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    // When the element is in view, add the 'visible' class
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1 // Trigger when 10% of the element is visible
+            });
+
+            // Get all elements with the 'scroll-reveal' class and start observing them
+            const hiddenElements = document.querySelectorAll('.scroll-reveal');
+            hiddenElements.forEach(el => observer.observe(el));
+        });
+    </script>
+
+</body>
+</html>
+
